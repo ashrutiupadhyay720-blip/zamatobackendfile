@@ -1,7 +1,7 @@
 const Sequelize = require('sequelize');
 
-const db = new Sequelize('zamato', 'root', 'root', {
-  host: 'localhost',
+const db = new Sequelize('mysql://root:fpOOpyZcPCgQGKBgOwniciqfeWZKrsTk@tokaido.proxy.rlwy.net:50284/railway', {
+  
   dialect: 'mysql',
   logging: false,
 });
